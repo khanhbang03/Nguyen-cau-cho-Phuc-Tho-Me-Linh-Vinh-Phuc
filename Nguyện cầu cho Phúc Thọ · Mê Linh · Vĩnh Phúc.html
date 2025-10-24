@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Nguyện cầu cho Phúc Thọ · Mê Linh · Vĩnh Phúc</title>
+  <meta name="description" content="Nguyễn Khánh Bằng, Nguyễn Phúc Thọ, Nguyễn Phúc Thắng và Nguyễn Phúc Bảo luôn mong những điều tốt đẹp cho huyện Phúc Thọ, huyện Mê Linh và tỉnh Vĩnh Phúc." />
+  <style>
+    :root{
+      --bg:#f7fbff; --card:#ffffff; --muted:#667085;
+      --accent:#0b6efd; --glass: rgba(255,255,255,0.6);
+      --shadow: 0 6px 18px rgba(8,20,50,0.08);
+      --radius:12px;
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; background:
+      linear-gradient(180deg, #eaf4ff 0%, #f7fbff 60%);
+      color:#0f1724; -webkit-font-smoothing:antialiased;
+      -moz-osx-font-smoothing:grayscale;
+      line-height:1.45;
+      padding:28px;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:18px;}
+    header{display:flex;align-items:center;gap:16px;margin-bottom:22px;}
+    .logo{
+      width:68px;height:68px;border-radius:14px;background:linear-gradient(135deg,#0b6efd,#6dd3ff);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:var(--shadow);
+    }
+    h1{margin:0;font-size:22px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    main{display:grid;grid-template-columns:1fr 360px;gap:20px;margin-top:18px;}
+    @media (max-width:920px){ main{grid-template-columns:1fr;}}
+    .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:18px}
+    /* people */
+    .people{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    @media (max-width:560px){.people{grid-template-columns:1fr}}
+    .person{display:flex;gap:12px;align-items:center}
+    .avatar{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,#ffd36d,#ff7ab6);
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#1a1a1a;font-size:16px;box-shadow:0 6px 14px rgba(0,0,0,0.06)}
+    .person h3{margin:0;font-size:16px}
+    .person p{margin:4px 0 0;color:var(--muted);font-size:13px}
+    /* regions / wishes */
+    .regions{display:flex;gap:10px;margin-top:12px}
+    .region{flex:1;padding:12px;border-radius:10px;background:linear-gradient(180deg,#ffffff,#fbfdff);border:1px solid rgba(11,110,237,0.06)}
+    .region h4{margin:0 0 6px;font-size:15px}
+    .wish-list{list-style:none;padding:0;margin:0}
+    .wish-list li{font-size:14px;padding:6px 0;border-bottom:1px dashed rgba(10,10,10,0.03);color:#123}
+    /* guestbook */
+    .guestbook-form{display:grid;gap:8px}
+    input[type="text"], textarea{
+      width:100%;padding:10px;border-radius:8px;border:1px solid #e6eefc;background:#fff;font-size:14px;
+    }
+    button.btn{background:var(--accent);color:#fff;border:none;padding:10px 14px;border-radius:10px;font-weight:600;cursor:pointer}
+    .note{font-size:13px;color:var(--muted)}
+    .entries{margin-top:12px;display:flex;flex-direction:column;gap:8px}
+    .entry{background:linear-gradient(180deg,#fff,#fbfdff);padding:10px;border-radius:10px;border:1px solid rgba(10,10,10,0.03)}
+    .meta{font-size:12px;color:var(--muted)}
+    /* floating icons */
+    .float-icons{position:fixed;right:18px;bottom:18px;display:flex;flex-direction:column;gap:8px;z-index:30}
+    .fi{width:48px;height:48px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--glass);box-shadow:var(--shadow);backdrop-filter:blur(6px);cursor:pointer}
+    .footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
+    /* small helpers */
+    .center{display:flex;align-items:center;justify-content:center}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="logo">NB</div>
+      <div>
+        <h1>Nguyện cầu cho Phúc Thọ · Mê Linh · Vĩnh Phúc</h1>
+        <p class="lead">Nguyễn Khánh Bằng, Nguyễn Phúc Thọ, Nguyễn Phúc Thắng và Nguyễn Phúc Bảo luôn mong những điều tốt đẹp, tuyệt vời cho quê hương.</p>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="card">
+          <h2 style="margin-top:0">Về chúng tôi</h2>
+          <div class="people" aria-label="Team">
+            <div class="person">
+              <div class="avatar">KB</div>
+              <div><h3>Nguyễn Khánh Bằng</h3><p>Luôn hướng đến những điều tốt đẹp cho quê hương.</p></div>
+            </div>
+            <div class="person">
+              <div class="avatar">PT</div>
+              <div><h3>Nguyễn Phúc Thọ</h3><p>Nhiệt huyết, mong muốn phát triển cộng đồng.</p></div>
+            </div>
+            <div class="person">
+              <div class="avatar">PTh</div>
+              <div><h3>Nguyễn Phúc Thắng</h3><p>Tâm huyết với các hoạt động xã hội.</p></div>
+            </div>
+            <div class="person">
+              <div class="avatar">PB</div>
+              <div><h3>Nguyễn Phúc Bảo</h3><p>Ủng hộ sáng kiến vì cộng đồng địa phương.</p></div>
+            </div>
+          </div>
+
+          <hr style="margin:14px 0;border:none;border-top:1px solid rgba(10,10,10,0.04)">
+
+          <h3>Những lời cầu chúc</h3>
+          <div class="regions">
+            <div class="region">
+              <h4>Huyện Phúc Thọ</h4>
+              <ul class="wish-list" id="wishes-phuctho">
+                <li>An yên và phát triển bền vững</li>
+                <li>Giáo dục & y tế chất lượng hơn</li>
+              </ul>
+            </div>
+            <div class="region">
+              <h4>Huyện Mê Linh</h4>
+              <ul class="wish-list" id="wishes-melinh">
+                <li>Hạ tầng tốt, nông nghiệp xanh</li>
+                <li>Nhiều cơ hội việc làm cho người trẻ</li>
+              </ul>
+            </div>
+            <div class="region">
+              <h4>Tỉnh Vĩnh Phúc</h4>
+              <ul class="wish-list" id="wishes-vinhphuc">
+                <li>Ổn định, phồn vinh và an toàn</li>
+                <li>Thu hút đầu tư vì cộng đồng</li>
+              </ul>
+            </div>
+          </div>
+
+          <p class="note" style="margin-top:12px">Bạn muốn thêm lời chúc? Dùng phần "Lời chúc" bên dưới để gửi lời của bạn — chúng tôi sẽ lưu lại trên trình duyệt (local) để mọi người cùng đọc.</p>
+        </div>
+
+        <div class="card" style="margin-top:14px">
+          <h2 style="margin-top:0">Lời chúc & Guestbook</h2>
+          <form id="guestbook" class="guestbook-form" onsubmit="return false;">
+            <input type="text" id="name" placeholder="Tên của bạn (ví dụ: Hoàng A)" required />
+            <textarea id="message" placeholder="Viết lời chúc tốt đẹp cho Phúc Thọ / Mê Linh / Vĩnh Phúc..." rows="3" required></textarea>
+            <div style="display:flex;gap:8px">
+              <select id="target" style="padding:10px;border-radius:8px;border:1px solid #e6eefc">
+                <option value="Phúc Thọ">Huyện Phúc Thọ</option>
+                <option value="Mê Linh">Huyện Mê Linh</option>
+                <option value="Vĩnh Phúc">Tỉnh Vĩnh Phúc</option>
+                <option value="Tất cả">Tất cả</option>
+              </select>
+              <button class="btn" id="submitBtn">Gửi lời chúc</button>
+            </div>
+          </form>
+
+          <div class="entries" id="entries"></div>
+        </div>
+      </section>
+
+      <aside>
+        <div class="card">
+          <h3 style="margin-top:0">Chia sẻ & Tương tác</h3>
+          <p class="note">Bạn có thể chia sẻ trang này để lan tỏa những lời chúc tốt đẹp cho cộng đồng.</p>
+          <div style="display:flex;gap:8px;margin-top:10px">
+            <button class="btn" id="shareBtn">Sao chép link</button>
+            <button class="btn" id="clearBtn" style="background:#ff6b6b">Xóa local</button>
+          </div>
+
+          <hr style="margin:12px 0;border:none;border-top:1px solid rgba(10,10,10,0.04)">
+
+          <h4>Liên hệ</h4>
+          <p class="note">Trang này do cộng đồng tạo để gửi lời chúc — nếu bạn muốn đóng góp nội dung, liên hệ qua email: <strong>lienhe@example.com</strong> (thay đổi khi dùng thật).</p>
+        </div>
+
+        <div class="card" style="margin-top:12px;text-align:center">
+          <h4 style="margin:6px 0">Nguồn cảm hứng</h4>
+          <p class="note">Tổ ấm, quê hương, và những người bạn — mọi lời chúc đều quý giá.</p>
+        </div>
+      </aside>
+    </main>
+
+    <div class="footer">
+      © <span id="year"></span> Nguyễn Khánh Bằng · Nguyễn Phúc Thọ · Nguyễn Phúc Thắng · Nguyễn Phúc Bảo — Mong mọi điều tốt lành.
+    </div>
+  </div>
+
+  <!-- floating quick actions -->
+  <div class="float-icons" aria-hidden="false">
+    <div class="fi center" title="Tìm lời chúc" id="quickFind">🔎</div>
+    <div class="fi center" title="Lên đầu trang" id="quickTop">⬆️</div>
+  </div>
+
+<script>
+  // Init date
+  document.getElementById('year').textContent = new Date().getFullYear();
+
+  // Guestbook storage key
+  const STORAGE_KEY = 'phuctho_guestbook_entries_v1';
+  const entriesEl = document.getElementById('entries');
+
+  // Load saved entries
+  function loadEntries(){
+    let items = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    renderEntries(items);
+  }
+
+  function renderEntries(items){
+    entriesEl.innerHTML = '';
+    if(items.length === 0){
+      entriesEl.innerHTML = '<div class="note">Chưa có lời chúc nào — bạn hãy là người đầu tiên!</div>';
+      return;
+    }
+    // newest first
+    items.slice().reverse().forEach(it => {
+      const div = document.createElement('div'); div.className = 'entry';
+      div.innerHTML = '<div style="display:flex;justify-content:space-between;align-items:center"><strong>'+escapeHtml(it.name)+'</strong><div class="meta">'+escapeHtml(it.target)+' • '+new Date(it.time).toLocaleString()+'</div></div><div style="margin-top:6px">'+escapeHtml(it.message)+'</div>';
+      entriesEl.appendChild(div);
+    });
+  }
+
+  // escape to avoid injection
+  function escapeHtml(s){
+    if(!s) return '';
+    return s.replace(/[&<>"'`]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;','`':'&#96;'}[c]));
+  }
+
+  // submit handler
+  document.getElementById('submitBtn').addEventListener('click',()=>{
+    const name = document.getElementById('name').value.trim();
+    const message = document.getElementById('message').value.trim();
+    const target = document.getElementById('target').value;
+    if(!name || !message){ alert('Vui lòng nhập tên và lời chúc.'); return; }
+    const items = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    items.push({name, message, target, time: new Date().toISOString()});
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(items));
+    document.getElementById('name').value=''; document.getElementById('message').value='';
+    loadEntries();
+    // show a subtle confirmation
+    const old = document.getElementById('submitBtn').textContent;
+    document.getElementById('submitBtn').textContent = 'Đã gửi ✓';
+    setTimeout(()=> document.getElementById('submitBtn').textContent = old, 1500);
+  });
+
+  // share / copy link
+  document.getElementById('shareBtn').addEventListener('click', async ()=>{
+    try{
+      await navigator.clipboard.writeText(location.href);
+      alert('Đã sao chép link trang vào clipboard — chia sẻ để lan tỏa!');
+    }catch(e){
+      prompt('Sao chép link trang:', location.href);
+    }
+  });
+
+  // clear local
+  document.getElementById('clearBtn').addEventListener('click',()=>{
+    if(confirm('Xác nhận xóa toàn bộ lời chúc (lưu trên trình duyệt)?')) {
+      localStorage.removeItem(STORAGE_KEY);
+      loadEntries();
+    }
+  });
+
+  // quick actions
+  document.getElementById('quickTop').addEventListener('click',()=> window.scrollTo({top:0,behavior:'smooth'}));
+  document.getElementById('quickFind').addEventListener('click',()=>{
+    const q = prompt('Tìm trong lời chúc (gõ từ khóa):');
+    if(!q) return;
+    const items = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]').filter(it => (it.name+it.message+it.target).toLowerCase().includes(q.toLowerCase()));
+    if(items.length===0){ alert('Không tìm thấy kết quả với: '+q); return; }
+    // show first match in alert (can be extended)
+    const first = items[items.length-1];
+    alert('Tìm thấy:\\n' + first.name + ' ('+first.target+')\\n' + first.message);
+  });
+
+  // seed wishes lists (if you want to prepopulate more)
+  (function seedRegionLists(){
+    const phuctho = document.getElementById('wishes-phuctho');
+    const melinh = document.getElementById('wishes-melinh');
+    const vinhphuc = document.getElementById('wishes-vinhphuc');
+    // already has some defaults; function exists for extension if needed
+  })();
+
+  // load on start
+  loadEntries();
+</script>
+</body>
+</html>
